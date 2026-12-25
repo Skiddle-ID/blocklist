@@ -5,7 +5,7 @@ If you used this Blocklist on your project please updated to used links from the
 If you need near real-time update used file from my [Blocklist CDN](https://blocklist.skiddle.id/)
 
 <!-- SUMMARY:START -->
-### 🧾 Blocklist Summary (Last Updated: 2026-12-24 22:42:27)
+### 🧾 Blocklist Summary (Last Updated: 2026-12-25 02:58:13)
 
 | List         | Entries |
 |--------------|---------|
