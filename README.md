@@ -5,12 +5,12 @@ If you used this Blocklist on your project please updated to used links from the
 If you need near real-time update used file from my [Blocklist CDN](https://blocklist.skiddle.id/)
 
 <!-- SUMMARY:START -->
-### 🧾 Blocklist Summary (Last Updated: 2026-12-27 06:59:30)
+### 🧾 Blocklist Summary (Last Updated: 2026-12-27 14:26:35)
 
 | List         | Entries |
 |--------------|---------|
-| Domains      | 10524481 |
-| IP Address   | 102874 |
+| Domains      | 10531640 |
+| IP Address   | 102875 |
 | Situs Judi   | 1 |
 
 <!-- SUMMARY:END -->
